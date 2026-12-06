@@ -1,0 +1,313 @@
+[gd_resource type="SpriteFrames" load_steps=43 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/dark-samurai-lunge-vfx.png" id="1_vfx"]
+
+[sub_resource type="AtlasTexture" id="Vfx_r0_c0"]
+atlas = ExtResource("1_vfx")
+region = Rect2(0, 0, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r0_c1"]
+atlas = ExtResource("1_vfx")
+region = Rect2(224, 0, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r0_c2"]
+atlas = ExtResource("1_vfx")
+region = Rect2(448, 0, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r0_c3"]
+atlas = ExtResource("1_vfx")
+region = Rect2(672, 0, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r0_c4"]
+atlas = ExtResource("1_vfx")
+region = Rect2(896, 0, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r0_c5"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1120, 0, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r0_c6"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1344, 0, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r0_c7"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1568, 0, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r1_c0"]
+atlas = ExtResource("1_vfx")
+region = Rect2(0, 104, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r1_c1"]
+atlas = ExtResource("1_vfx")
+region = Rect2(224, 104, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r1_c2"]
+atlas = ExtResource("1_vfx")
+region = Rect2(448, 104, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r1_c3"]
+atlas = ExtResource("1_vfx")
+region = Rect2(672, 104, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r1_c4"]
+atlas = ExtResource("1_vfx")
+region = Rect2(896, 104, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r1_c5"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1120, 104, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r1_c6"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1344, 104, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r1_c7"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1568, 104, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r1_c8"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1792, 104, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c0"]
+atlas = ExtResource("1_vfx")
+region = Rect2(0, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c1"]
+atlas = ExtResource("1_vfx")
+region = Rect2(224, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c2"]
+atlas = ExtResource("1_vfx")
+region = Rect2(448, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c3"]
+atlas = ExtResource("1_vfx")
+region = Rect2(672, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c4"]
+atlas = ExtResource("1_vfx")
+region = Rect2(896, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c5"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1120, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c6"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1344, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c7"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1568, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c8"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1792, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c9"]
+atlas = ExtResource("1_vfx")
+region = Rect2(2016, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r2_c10"]
+atlas = ExtResource("1_vfx")
+region = Rect2(2240, 208, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c0"]
+atlas = ExtResource("1_vfx")
+region = Rect2(0, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c1"]
+atlas = ExtResource("1_vfx")
+region = Rect2(224, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c2"]
+atlas = ExtResource("1_vfx")
+region = Rect2(448, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c3"]
+atlas = ExtResource("1_vfx")
+region = Rect2(672, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c4"]
+atlas = ExtResource("1_vfx")
+region = Rect2(896, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c5"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1120, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c6"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1344, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c7"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1568, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c8"]
+atlas = ExtResource("1_vfx")
+region = Rect2(1792, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c9"]
+atlas = ExtResource("1_vfx")
+region = Rect2(2016, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c10"]
+atlas = ExtResource("1_vfx")
+region = Rect2(2240, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c11"]
+atlas = ExtResource("1_vfx")
+region = Rect2(2464, 312, 224, 104)
+
+[sub_resource type="AtlasTexture" id="Vfx_r3_c12"]
+atlas = ExtResource("1_vfx")
+region = Rect2(2688, 312, 224, 104)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 0.70,
+"texture": SubResource("Vfx_r0_c0")
+}, {
+"duration": 0.70,
+"texture": SubResource("Vfx_r0_c1")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r0_c2")
+}, {
+"duration": 1.20,
+"texture": SubResource("Vfx_r0_c3")
+}, {
+"duration": 1.10,
+"texture": SubResource("Vfx_r0_c4")
+}, {
+"duration": 0.90,
+"texture": SubResource("Vfx_r0_c5")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r0_c6")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r0_c7")
+}],
+"loop": false,
+"name": &"lunge1",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 0.70,
+"texture": SubResource("Vfx_r1_c0")
+}, {
+"duration": 0.70,
+"texture": SubResource("Vfx_r1_c1")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r1_c2")
+}, {
+"duration": 1.00,
+"texture": SubResource("Vfx_r1_c3")
+}, {
+"duration": 1.10,
+"texture": SubResource("Vfx_r1_c4")
+}, {
+"duration": 1.10,
+"texture": SubResource("Vfx_r1_c5")
+}, {
+"duration": 0.90,
+"texture": SubResource("Vfx_r1_c6")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r1_c7")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r1_c8")
+}],
+"loop": false,
+"name": &"lunge2",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 0.70,
+"texture": SubResource("Vfx_r2_c0")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r2_c1")
+}, {
+"duration": 1.00,
+"texture": SubResource("Vfx_r2_c2")
+}, {
+"duration": 1.00,
+"texture": SubResource("Vfx_r2_c3")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r2_c4")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r2_c5")
+}, {
+"duration": 1.00,
+"texture": SubResource("Vfx_r2_c6")
+}, {
+"duration": 1.10,
+"texture": SubResource("Vfx_r2_c7")
+}, {
+"duration": 0.90,
+"texture": SubResource("Vfx_r2_c8")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r2_c9")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r2_c10")
+}],
+"loop": false,
+"name": &"lunge3",
+"speed": 22.0
+}, {
+"frames": [{
+"duration": 0.80,
+"texture": SubResource("Vfx_r3_c0")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r3_c1")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r3_c2")
+}, {
+"duration": 0.90,
+"texture": SubResource("Vfx_r3_c3")
+}, {
+"duration": 0.90,
+"texture": SubResource("Vfx_r3_c4")
+}, {
+"duration": 1.30,
+"texture": SubResource("Vfx_r3_c5")
+}, {
+"duration": 1.20,
+"texture": SubResource("Vfx_r3_c6")
+}, {
+"duration": 1.10,
+"texture": SubResource("Vfx_r3_c7")
+}, {
+"duration": 1.00,
+"texture": SubResource("Vfx_r3_c8")
+}, {
+"duration": 0.90,
+"texture": SubResource("Vfx_r3_c9")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r3_c10")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r3_c11")
+}, {
+"duration": 0.80,
+"texture": SubResource("Vfx_r3_c12")
+}],
+"loop": false,
+"name": &"lunge4",
+"speed": 18.0
+}]

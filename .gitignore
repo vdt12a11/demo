@@ -1,0 +1,13 @@
+# Godot 4 generated cache & local state
+.godot/
+.forge/
+*.translation
+
+# Source video clips & intermediate art build workspace (not needed to run Godot project)
+art_src/
+
+# Python / OS temp files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

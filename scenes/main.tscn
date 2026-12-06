@@ -1,0 +1,218 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_player"]
+[ext_resource type="SpriteFrames" path="res://assets/sprites/dark-samurai.tres" id="2_samurai"]
+[ext_resource type="Script" path="res://scripts/camera_shake.gd" id="3_cam"]
+[ext_resource type="Script" path="res://scripts/dummy_enemy.gd" id="4_dummy"]
+[ext_resource type="SpriteFrames" path="res://assets/sprites/dark-samurai-lunge-vfx.tres" id="5_lunge_vfx"]
+
+[sub_resource type="Environment" id="Environment_gothic"]
+background_mode = 3
+glow_enabled = true
+glow_intensity = 0.75
+glow_strength = 0.9
+glow_bloom = 0.22
+glow_blend_mode = 0
+glow_hdr_threshold = 1.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_floor"]
+size = Vector2(1280, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_plat"]
+size = Vector2(150, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wall"]
+size = Vector2(32, 420)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
+size = Vector2(22, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hitbox"]
+size = Vector2(104, 72)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dummy"]
+size = Vector2(24, 62)
+
+[node name="Main" type="Node2D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_gothic")
+
+[node name="Backdrop" type="Node2D" parent="."]
+
+[node name="Sky" type="Polygon2D" parent="Backdrop"]
+color = Color(0.055, 0.05, 0.082, 1)
+polygon = PackedVector2Array(-480, -240, 1120, -240, 1120, 380, -480, 380)
+
+[node name="CathedralWindowGlow" type="Polygon2D" parent="Backdrop"]
+position = Vector2(320, 128)
+color = Color(1.65, 0.95, 0.42, 0.32)
+polygon = PackedVector2Array(-44, -92, 0, -124, 44, -92, 44, 152, -44, 152)
+
+[node name="CathedralWindowCore" type="Polygon2D" parent="Backdrop"]
+position = Vector2(320, 128)
+color = Color(1.45, 0.88, 0.46, 0.75)
+polygon = PackedVector2Array(-26, -78, 0, -104, 26, -78, 26, 152, -26, 152)
+
+[node name="Pillar1" type="Polygon2D" parent="Backdrop"]
+color = Color(0.095, 0.088, 0.135, 1)
+polygon = PackedVector2Array(40, -120, 92, -120, 92, 280, 40, 280)
+
+[node name="Pillar2" type="Polygon2D" parent="Backdrop"]
+color = Color(0.095, 0.088, 0.135, 1)
+polygon = PackedVector2Array(215, -120, 265, -120, 265, 280, 215, 280)
+
+[node name="Pillar3" type="Polygon2D" parent="Backdrop"]
+color = Color(0.095, 0.088, 0.135, 1)
+polygon = PackedVector2Array(375, -120, 425, -120, 425, 280, 375, 280)
+
+[node name="Pillar4" type="Polygon2D" parent="Backdrop"]
+color = Color(0.095, 0.088, 0.135, 1)
+polygon = PackedVector2Array(550, -120, 602, -120, 602, 280, 550, 280)
+
+[node name="Floor" type="StaticBody2D" parent="."]
+position = Vector2(320, 304)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor"]
+shape = SubResource("RectangleShape2D_floor")
+
+[node name="FloorVisual" type="Polygon2D" parent="Floor"]
+color = Color(0.115, 0.105, 0.155, 1)
+polygon = PackedVector2Array(-640, -24, 640, -24, 640, 60, -640, 60)
+
+[node name="FloorTrim" type="Polygon2D" parent="Floor"]
+color = Color(0.24, 0.21, 0.30, 1)
+polygon = PackedVector2Array(-640, -24, 640, -24, 640, -19, -640, -19)
+
+[node name="LeftWall" type="StaticBody2D" parent="."]
+position = Vector2(-280, 110)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall"]
+shape = SubResource("RectangleShape2D_wall")
+
+[node name="RightWall" type="StaticBody2D" parent="."]
+position = Vector2(920, 110)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall"]
+shape = SubResource("RectangleShape2D_wall")
+
+[node name="Platform1" type="StaticBody2D" parent="."]
+position = Vector2(150, 198)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform1"]
+shape = SubResource("RectangleShape2D_plat")
+
+[node name="Visual" type="Polygon2D" parent="Platform1"]
+color = Color(0.18, 0.16, 0.24, 1)
+polygon = PackedVector2Array(-75, -7, 75, -7, 75, 7, -75, 7)
+
+[node name="Trim" type="Polygon2D" parent="Platform1"]
+color = Color(0.32, 0.28, 0.40, 1)
+polygon = PackedVector2Array(-75, -7, 75, -7, 75, -4, -75, -4)
+
+[node name="Platform2" type="StaticBody2D" parent="."]
+position = Vector2(490, 158)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform2"]
+shape = SubResource("RectangleShape2D_plat")
+
+[node name="Visual" type="Polygon2D" parent="Platform2"]
+color = Color(0.18, 0.16, 0.24, 1)
+polygon = PackedVector2Array(-75, -7, 75, -7, 75, 7, -75, 7)
+
+[node name="Trim" type="Polygon2D" parent="Platform2"]
+color = Color(0.32, 0.28, 0.40, 1)
+polygon = PackedVector2Array(-75, -7, 75, -7, 75, -4, -75, -4)
+
+[node name="Player" type="CharacterBody2D" parent="."]
+position = Vector2(220, 278)
+script = ExtResource("1_player")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player"]
+texture_filter = 1
+position = Vector2(0, -46)
+sprite_frames = ExtResource("2_samurai")
+animation = &"idle"
+
+[node name="SlashVFX" type="AnimatedSprite2D" parent="Player"]
+visible = false
+z_index = 2
+texture_filter = 1
+position = Vector2(0, -46)
+sprite_frames = ExtResource("5_lunge_vfx")
+animation = &"lunge1"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+position = Vector2(0, -32)
+shape = SubResource("RectangleShape2D_player")
+
+[node name="AttackHitbox" type="Area2D" parent="Player"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/AttackHitbox"]
+position = Vector2(54, -36)
+shape = SubResource("RectangleShape2D_hitbox")
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+position = Vector2(0, -56)
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+limit_left = -260
+limit_right = 900
+limit_bottom = 340
+script = ExtResource("3_cam")
+
+[node name="DummyEnemy1" type="CharacterBody2D" parent="."]
+position = Vector2(390, 278)
+script = ExtResource("4_dummy")
+
+[node name="BodyPoly" type="Polygon2D" parent="DummyEnemy1"]
+color = Color(0.45, 0.14, 0.20, 1)
+polygon = PackedVector2Array(-12, -62, 12, -62, 12, 0, -12, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DummyEnemy1"]
+position = Vector2(0, -31)
+shape = SubResource("RectangleShape2D_dummy")
+
+[node name="HitLabel" type="Label" parent="DummyEnemy1"]
+offset_left = -36.0
+offset_top = -84.0
+offset_right = 36.0
+offset_bottom = -64.0
+horizontal_alignment = 1
+text = "DUMMY"
+
+[node name="DummyEnemy2" type="CharacterBody2D" parent="."]
+position = Vector2(490, 148)
+script = ExtResource("4_dummy")
+
+[node name="BodyPoly" type="Polygon2D" parent="DummyEnemy2"]
+color = Color(0.45, 0.14, 0.20, 1)
+polygon = PackedVector2Array(-12, -62, 12, -62, 12, 0, -12, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DummyEnemy2"]
+position = Vector2(0, -31)
+shape = SubResource("RectangleShape2D_dummy")
+
+[node name="HitLabel" type="Label" parent="DummyEnemy2"]
+offset_left = -36.0
+offset_top = -84.0
+offset_right = 36.0
+offset_bottom = -64.0
+horizontal_alignment = 1
+text = "DUMMY"
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Controls" type="Label" parent="HUD"]
+offset_left = 10.0
+offset_top = 8.0
+offset_right = 630.0
+offset_bottom = 28.0
+text = "A/D: Run | Space: Jump | J/LMB: 4-Hit | L/RMB: Guard | H: Test Hit/Deflect | Q: Stance | E: VFX | K: Dash"
+
+[node name="AnimInfo" type="Label" parent="HUD"]
+offset_left = 10.0
+offset_top = 28.0
+offset_right = 560.0
+offset_bottom = 48.0
+text = "Stance: [1] WIDE LUNGE | Reach: -- | Anim: idle (1/9)"
